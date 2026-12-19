@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="918" height="352" viewBox="0 0 918 352">
+<defs>
+<linearGradient id="cover" x1="0" x2="1" y1="0" y2=".12"><stop stop-color="#050916"/><stop offset=".8" stop-color="#07162d"/><stop offset=".92" stop-color="#091a35"/><stop offset="1" stop-color="#091a35" stop-opacity="0"/></linearGradient>
+<linearGradient id="border"><stop stop-color="#32c7ed"/><stop offset=".56" stop-color="#8173ff"/><stop offset="1" stop-color="#ef6bc9"/></linearGradient>
+<linearGradient id="text" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#ffffff"/><stop offset=".23" stop-color="#9bf3ff"/><stop offset=".47" stop-color="#e8f1ff"/><stop offset=".62" stop-color="#699ee9"/><stop offset=".85" stop-color="#c4a8fa"/><stop offset="1" stop-color="#f2b9fd"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#162b49"/><stop offset=".5" stop-color="#22203e"/><stop offset="1" stop-color="#17172b"/></linearGradient>
+<filter id="shadow" x="-20%" y="-30%" width="140%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#7188b0" opacity=".17"/></pattern>
+</defs>
+<rect width="515" height="352" fill="url(#cover)"/>
+<rect width="450" height="352" fill="url(#dots)"/>
+<path d="M20 17H180" stroke="#36d7ff" opacity=".5" stroke-width="1"/>
+<path d="M20 17L20 37" stroke="#36d7ff" opacity=".5" stroke-width="1"/>
+<path d="M20 331H175" stroke="#9a75f9" opacity=".5" stroke-width="1"/>
+<path d="M20 311V331" stroke="#9a75f9" opacity=".5" stroke-width="1"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="34" y="48" font-size="11.5" font-weight="700" letter-spacing="3.1" fill="#63e5fa">YASH.DEV / ENGINEERING</text>
+<!-- Beveled/chrome lettering with a tangible extrusion and a reflected light edge. -->
+<g font-weight="bold" font-size="55" letter-spacing="-2.4">
+<text x="36" y="124" fill="#5b61e5" opacity=".55" filter="url(#shadow)">YASH PATEL</text>
+<text x="37" y="120" fill="#112140" stroke="#142342" stroke-width="2">YASH PATEL</text>
+<text x="36" y="118" fill="#26376d" stroke="#30477d" stroke-width="1">YASH PATEL</text>
+<text x="35" y="116" fill="#4261a2" opacity=".95">YASH PATEL</text>
+<text x="34" y="113" fill="url(#text)" stroke="#d5edff" stroke-width=".35" paint-order="stroke">YASH PATEL</text>
+</g>
+<rect x="35" y="132" width="370" height="2.5" rx="1.3" fill="url(#border)"/>
+<text x="35" y="166" font-size="19.5" font-weight="700" fill="#edf4ff">FULL-STACK + AI ENGINEER</text>
+<text x="35" y="196" font-size="15.3" font-weight="700" fill="#b4c8e9">General Manager · CodePov Technology</text>
+<text x="35" y="220" font-size="12.5" fill="#9eb3d3">GenAI  ·  Microservices  ·  Cloud Architecture</text>
+<g transform="translate(35 249)">
+<rect width="161" height="49" rx="9" fill="#020715" opacity=".75" transform="translate(2 4)"/>
+<rect width="161" height="49" rx="9" fill="url(#metal)" stroke="#4dbbdf" stroke-opacity=".85"/>
+<text x="12" y="21" font-size="19" font-weight="700" fill="#64e9ff">4+ YEARS</text>
+<text x="12" y="37" font-size="9" font-weight="700" letter-spacing="1.2" fill="#bccfe3">EXPERIENCE</text>
+<rect x="174" width="196" height="49" rx="9" fill="#020715" opacity=".75" transform="translate(2 4)"/>
+<rect x="174" width="196" height="49" rx="9" fill="url(#metal)" stroke="#aa79fa" stroke-opacity=".85"/>
+<text x="187" y="21" font-size="16" font-weight="700" fill="#d6c5ff">GUJARAT, INDIA</text>
+<text x="187" y="37" font-size="9" font-weight="700" letter-spacing="1.1" fill="#bccfe3">ENGINEERING LEADERSHIP</text>
+</g>
+</g>
+<rect x="1" y="1" width="916" height="350" rx="15" fill="none" stroke="url(#border)" stroke-opacity=".7" stroke-width="2"/>
+</svg>
