@@ -1,75 +1,104 @@
 <div align="center">
 
-![Yash Patel — Full-Stack Developer & AI Engineer](https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,48:00D4FF,100:FF4ECD&height=260&section=header&text=YASH%20PATEL&fontSize=66&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=FULL-STACK%20DEVELOPER%20%E2%80%A2%20AI%20ENGINEER&descAlignY=59&descSize=20)
+<img src="./assets/hero-3d.gif" alt="Cinematic 3D holographic AI core for Yash Patel, Full-Stack and AI Engineer" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=2600&pause=800&color=22D3EE&center=true&vCenter=true&width=620&lines=Designing+intelligent+web+experiences;Building+with+code%2C+creativity+%26+AI)](https://git.io/typing-svg)
-
-[![Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-7F00FF?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-eight-tawny-66.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GITHUB_PROFILE-00B8D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yash121patel)
-[![Available](https://img.shields.io/badge/STATUS-OPEN_TO_COLLABORATE-FF4ECD?style=for-the-badge&logo=rocket&logoColor=white)](https://portfolio-eight-tawny-66.vercel.app/#contact)
+[![Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-0B90BB?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-eight-tawny-66.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-6656C8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/patel-yash-b6123122a/)
+[![Email](https://img.shields.io/badge/CONTACT_ME-CE4B92?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patelyash980123@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-18253A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yash121patel)
 
 </div>
 
-## ⚡ Creative Developer. Practical Builder.
+## Engineering intelligent systems
 
-I turn ambitious ideas into polished digital products—from responsive interfaces and full-stack systems to AI-powered experiences. My focus is simple: build useful products that look exceptional and work beautifully.
+I'm **Yash Patel**, a Software Engineer with **4+ years of experience** building distributed applications, full-stack platforms, cloud-native microservices and AI-powered solutions in Gujarat, India.
 
-<div align="center">
+Currently, I work as **General Manager at CodePov Technology**, leading engineering teams, architecture, AI initiatives, technical recruitment and delivery. My technical focus connects Java/Spring Boot, React/Node.js, Python, LLMs and RAG with reliable cloud infrastructure.
 
-| 🌐 Web Experiences | 🧠 AI-Powered Products | ✨ Product Thinking |
+| Production impact | Event-driven systems | Intelligent workflows |
 | :---: | :---: | :---: |
-| Responsive, high-performance interfaces | Smart workflows & intelligent tools | Clear, user-first solutions |
+| **99.9%** uptime | **40%** higher message throughput | **22%** fewer fraud false positives |
+| Sunline Energy | Sunline Energy | Future |
 
+## Professional experience
+
+### General Manager · CodePov Technology
+**Nov 2026 – Present · India**
+
+Technology & Engineering Management · Full-Stack Development · AI Engineering
+
+- Lead cross-functional engineering teams and end-to-end technology operations.
+- Drive technology strategy, scalable software architecture and AI-powered solutions.
+- Oversee technical recruitment, client relationships, project delivery, team performance and business growth.
+
+### Software Engineer · Sunline Energy
+**Dec 2025 – Oct 2026 · India**
+
+- Designed and deployed a containerized MERN retail microservices system on AWS ECS, achieving **99.9% uptime**.
+- Developed React and Angular dashboards, improving customer retention and engagement by **25%**.
+- Built Kafka and RabbitMQ inventory pipelines, increasing throughput by **40%** and reducing system response time by **30%**.
+
+### Software Engineer · Deloitte
+**Jul 2024 – Oct 2025 · India**
+
+- Built Java/Spring Boot transaction microservices with Hibernate, reducing manual reconciliation by **40%**.
+- Optimized reporting queries with JPA and Redis, reducing execution time from **7s to 3s**.
+- Implemented REST-integrated payment processing, retry and tracking mechanisms, reducing failed transactions by **30%**.
+
+### Full Stack Developer · Future
+**Jan 2023 – Jun 2024 · India**
+
+- Developed Java/Spring Boot/MySQL fraud-detection microservices and REST APIs, improving data integrity by **40%**.
+- Integrated LLMs, RAG and Apache Kafka for real-time transaction analysis, reducing false positives by **22%**.
+- Built Docker CI/CD and AWS deployments, supporting blue-green releases and reducing query latency by **30%**.
+
+## Technology stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,react,angular,nodejs,express,spring,hibernate,nextjs,vue&perline=6" alt="Java, Python, JavaScript, TypeScript, React, Angular, Node, Express, Spring, Hibernate, Next.js, Vue" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,aws,azure,gcp,docker,kubernetes,jenkins,git,github&perline=6" alt="MongoDB, MySQL, PostgreSQL, Redis, AWS, Azure, GCP, Docker, Kubernetes, Jenkins, Git, GitHub" />
 </div>
 
-## 🪐 Tech Universe
+| Domain | Stack |
+| :--- | :--- |
+| **Languages** | Java, Python, JavaScript, TypeScript, SQL, C, C++, C#, Go, Shell |
+| **Frontend & Web** | React, Angular, Vue, HTML/CSS, Bootstrap, jQuery, AJAX, JSP/Servlets/JSTL, JSON/XML |
+| **Backend & APIs** | Spring/Hibernate/JPA, Node/Express, REST/GraphQL, Microservices |
+| **AI Engineering** | LLMs, RAG, LangChain, FastAPI, Vector Databases, AI Agents |
+| **Data & Cloud** | MongoDB, MySQL, PostgreSQL, Redis, Cassandra, Oracle, SQL Server, Snowflake, AWS, Azure, GCP |
+| **DevOps & Delivery** | Docker, Kubernetes, Jenkins, Maven, Git/GitHub/GitLab, CI/CD, Agile/Scrum, TDD |
+
+## Selected portfolio projects
+
+| Project | Technical focus |
+| :--- | :--- |
+| **AI Smart Village Governance Portal** | Grievance triage, multilingual LLM assistance, Next.js, FastAPI, LangChain, RAG |
+| **Enterprise Multi-Agent AI Assistant** | Document Q&A, retrieval, vector search, LangChain, Python, React |
+| **3D Interactive Web Experience & AI Visualizer** | Three.js, WebGL, React and GSAP |
+| **AI-Powered Global Travel & Booking Platform** | Recommendations, booking engine, maps, React, Node.js, MongoDB |
+
+**AI agent workflows featured in my portfolio:** Software engineering, voice sales, multi-agent business operations, lead generation, DevOps/SRE, e-commerce, data analytics, recruitment, security operations and website/app building.
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,py,react,nodejs,git,github,vite&theme=dark&perline=8)](https://skillicons.dev)
+[Explore all projects and workflows →](https://portfolio-eight-tawny-66.vercel.app/#projects)
 
 </div>
 
-<div align="center">
+## Education
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111827)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-
-</div>
-
-## 🚀 What I Build
-
-- **Full-stack web applications** with clean, responsive user experiences
-- **AI & automation tools** that make workflows faster and smarter
-- **Interactive product experiences** with modern motion and visual polish
-- **Practical solutions** designed around real user and business needs
-
-## 📊 GitHub Snapshot
-
-<div align="center">
-
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=yash121patel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=FF4ECD" alt="Yash's GitHub stats" />
-<img height="155" src="https://github-readme-streak-stats.herokuapp.com/?user=yash121patel&theme=tokyonight&hide_border=true&background=0D1117&ring=FF4ECD&fire=22D3EE&currStreakLabel=FFFFFF" alt="GitHub streak" />
-
-</div>
-
-## 🎯 Currently Exploring
-
-> Modern full-stack architecture, TypeScript, AI integrations, and expressive web experiences.
-
-<div align="center">
-
-### 🌟 [See the full portfolio experience](https://portfolio-eight-tawny-66.vercel.app/)
-
-*Build with intention. Learn continuously. Ship meaningful work.*
-
-</div>
+| Degree | University | Duration |
+| :--- | :--- | :--- |
+| Master of Computer Applications (MCA) | Ganpat University, Gujarat | Aug 2024 – May 2026 |
+| Bachelor of Computer Applications (BCA) | Sankalchand Patel University, Gujarat | Aug 2021 – May 2024 |
 
 ---
 
 <div align="center">
-  <sub>Open to interesting ideas, collaborations, and product conversations.</sub>
+
+**Build reliable systems. Lead with purpose. Engineer with intelligence.**
+
+[Portfolio](https://portfolio-eight-tawny-66.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/patel-yash-b6123122a/) · [Email](mailto:patelyash980123@gmail.com)
+
 </div>
