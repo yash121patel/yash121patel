@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hey, I'm Yash Patel 👋
 
-<!--
-**yash121patel/yash121patel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full-Stack Developer • Web Experiences • AI-Powered Products
 
-Here are some ideas to get you started:
+I build modern, practical digital products with a focus on clean interfaces, reliable functionality, and great user experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I’m Building
+
+- Responsive full-stack web applications
+- AI and machine-learning experiments
+- Thoughtful portfolio and product experiences
+- Practical tools that solve real problems
+
+## 🛠️ Tech Toolbox
+
+| Area | Technologies |
+| --- | --- |
+| Languages | JavaScript, TypeScript, Python, HTML, CSS |
+| Web | Modern front-end development, responsive UI, APIs |
+| Data & AI | Jupyter Notebooks, AI/ML experimentation |
+| Workflow | Git, GitHub, project-based learning |
+
+## 🎯 Current Focus
+
+- Building polished web products from idea to deployment
+- Deepening TypeScript and full-stack development skills
+- Exploring AI-powered features that make products more useful
+
+## ✨ How I Work
+
+> Build with intent. Learn in public. Improve with every iteration.
+
+I enjoy turning ideas into clean, usable products—balancing visual detail with strong technical foundations.
+
+## 🤝 Let’s Connect
+
+Feel free to explore my repositories, follow my work, or collaborate on something interesting.
+
+---
+
+<sub>Thanks for stopping by — more projects coming soon.</sub>
