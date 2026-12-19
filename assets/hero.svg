@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Yash Patel — Full-Stack Developer</title>
+  <desc id="desc">A colorful animated 3D-inspired developer profile banner.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1026"/><stop offset=".48" stop-color="#22105a"/><stop offset="1" stop-color="#071c31"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7c3aed"/><stop offset=".48" stop-color="#22d3ee"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+    <radialGradient id="orbA"><stop stop-color="#d8b4fe"/><stop offset=".38" stop-color="#8b5cf6"/><stop offset="1" stop-color="#4c1d95"/></radialGradient>
+    <radialGradient id="orbB"><stop stop-color="#a5f3fc"/><stop offset=".42" stop-color="#06b6d4"/><stop offset="1" stop-color="#164e63"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="12" flood-color="#000" flood-opacity=".45"/></filter>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <g opacity=".28" stroke="#a5f3fc"><path d="M0 332L260 150 500 338 760 95 1200 274" fill="none"/><path d="M0 372L335 205 615 370 930 164 1200 315" fill="none"/></g>
+  <g filter="url(#glow)" opacity=".9"><circle cx="1060" cy="72" r="2" fill="#fff"/><circle cx="1120" cy="166" r="3" fill="#67e8f9"/><circle cx="862" cy="55" r="2" fill="#f9a8d4"/><circle cx="745" cy="112" r="2" fill="#fff"/></g>
+  <g filter="url(#shadow)">
+    <circle cx="995" cy="142" r="98" fill="url(#orbA)"><animate attributeName="cy" values="142;118;142" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="1088" cy="278" r="62" fill="url(#orbB)"><animate attributeName="cx" values="1088;1058;1088" dur="5s" repeatCount="indefinite"/></circle>
+    <path d="M860 258l90-52 90 52v104l-90 52-90-52z" fill="url(#beam)" opacity=".95"><animateTransform attributeName="transform" type="rotate" values="0 950 284;360 950 284" dur="14s" repeatCount="indefinite"/></path>
+    <path d="M860 258l90 52 90-52-90-52z" fill="#e9d5ff" opacity=".75"/>
+  </g>
+  <rect x="72" y="80" width="545" height="254" rx="22" fill="#0f1738" fill-opacity=".72" stroke="#8b5cf6" stroke-opacity=".55"/>
+  <rect x="100" y="110" width="132" height="30" rx="15" fill="url(#beam)"/><text x="116" y="131" fill="#fff" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">WELCOME</text>
+  <text x="100" y="195" fill="#fff" font-family="Arial, sans-serif" font-size="47" font-weight="800">Yash Patel</text>
+  <text x="103" y="233" fill="#a5f3fc" font-family="Arial, sans-serif" font-size="22" font-weight="700">FULL-STACK DEVELOPER</text>
+  <text x="103" y="267" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="18">Designing modern web &amp; AI-powered products.</text>
+  <g transform="translate(102 294)"><rect width="150" height="26" rx="13" fill="#7c3aed" fill-opacity=".42"/><text x="16" y="18" fill="#e9d5ff" font-family="Arial, sans-serif" font-size="13" font-weight="700">BUILD • LEARN • SHIP</text></g>
+  <g opacity=".36"><path d="M30 30h1140v360H30z" fill="none" stroke="#67e8f9" stroke-dasharray="3 13"><animate attributeName="stroke-dashoffset" values="0;-160" dur="7s" repeatCount="indefinite"/></path></g>
+</svg>
