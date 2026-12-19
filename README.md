@@ -25,35 +25,7 @@
 
 ## Professional experience
 
-### General Manager · CodePov Technology
-**Nov 2026 – Present · India**
-
-Technology & Engineering Management · Full-Stack Development · AI Engineering
-
-- Lead cross-functional engineering teams and end-to-end technology operations.
-- Drive technology strategy, scalable software architecture and AI-powered solutions.
-- Oversee technical recruitment, client relationships, project delivery, team performance and business growth.
-
-### Software Engineer · Sunline Energy
-**Dec 2025 – Oct 2026 · India**
-
-- Designed and deployed a containerized MERN retail microservices system on AWS ECS, achieving **99.9% uptime**.
-- Developed React and Angular dashboards, improving customer retention and engagement by **25%**.
-- Built Kafka and RabbitMQ inventory pipelines, increasing throughput by **40%** and reducing system response time by **30%**.
-
-### Software Engineer · Deloitte
-**Jul 2024 – Oct 2025 · India**
-
-- Built Java/Spring Boot transaction microservices with Hibernate, reducing manual reconciliation by **40%**.
-- Optimized reporting queries with JPA and Redis, reducing execution time from **7s to 3s**.
-- Implemented REST-integrated payment processing, retry and tracking mechanisms, reducing failed transactions by **30%**.
-
-### Full Stack Developer · Future
-**Jan 2023 – Jun 2024 · India**
-
-- Developed Java/Spring Boot/MySQL fraud-detection microservices and REST APIs, improving data integrity by **40%**.
-- Integrated LLMs, RAG and Apache Kafka for real-time transaction analysis, reducing false positives by **22%**.
-- Built Docker CI/CD and AWS deployments, supporting blue-green releases and reducing query latency by **30%**.
+<img src="./experience-neon.svg" alt="Colorful professional experience timeline: Yash Patel's roles at CodePov Technology, Sunline Energy, Deloitte and Future, with verified technologies and outcomes." width="100%" />
 
 <div align="left">
 
