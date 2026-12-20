@@ -43,7 +43,7 @@
 
 <div align="center">
 
-<img src="./tech-stack-neon.svg" alt="Colourful technology stack covering languages, frontend, backend, AI, cloud and DevOps" width="100%" />
+<img src="./profile-details-neon.svg" alt="Colourful cards showing technology skills, selected projects, AI workflows and education" width="100%" />
 
 </div>
 
@@ -55,7 +55,6 @@
 | **AI Engineering** | LLMs, RAG, LangChain, FastAPI, Vector Databases, AI Agents |
 | **Data & Cloud** | MongoDB, MySQL, PostgreSQL, Redis, Cassandra, Oracle, SQL Server, Snowflake, AWS, Azure, GCP |
 | **DevOps & Delivery** | Docker, Kubernetes, Jenkins, Maven, Git/GitHub/GitLab, CI/CD, Agile/Scrum, TDD |
-
 
 <div align="left">
 
