@@ -47,15 +47,6 @@
 
 </div>
 
-| Domain | Stack |
-| :--- | :--- |
-| **Languages** | Java, Python, JavaScript, TypeScript, SQL, C, C++, C#, Go, Shell |
-| **Frontend & Web** | React, Angular, Vue, HTML/CSS, Bootstrap, jQuery, AJAX, JSP/Servlets/JSTL, JSON/XML |
-| **Backend & APIs** | Spring/Hibernate/JPA, Node/Express, REST/GraphQL, Microservices |
-| **AI Engineering** | LLMs, RAG, LangChain, FastAPI, Vector Databases, AI Agents |
-| **Data & Cloud** | MongoDB, MySQL, PostgreSQL, Redis, Cassandra, Oracle, SQL Server, Snowflake, AWS, Azure, GCP |
-| **DevOps & Delivery** | Docker, Kubernetes, Jenkins, Maven, Git/GitHub/GitLab, CI/CD, Agile/Scrum, TDD |
-
 <div align="left">
 
 ![FEATURED PROJECTS](https://img.shields.io/badge/FEATURED_PROJECTS-DB2777?style=for-the-badge&logo=sparkles&logoColor=white)
