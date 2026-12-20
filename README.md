@@ -41,6 +41,12 @@
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,aws,azure,gcp,docker,kubernetes,jenkins,git,github&perline=6" alt="MongoDB, MySQL, PostgreSQL, Redis, AWS, Azure, GCP, Docker, Kubernetes, Jenkins, Git, GitHub" />
 </div>
 
+<div align="center">
+
+<img src="./tech-stack-neon.svg" alt="Colourful technology stack covering languages, frontend, backend, AI, cloud and DevOps" width="100%" />
+
+</div>
+
 | Domain | Stack |
 | :--- | :--- |
 | **Languages** | Java, Python, JavaScript, TypeScript, SQL, C, C++, C#, Go, Shell |
@@ -49,6 +55,7 @@
 | **AI Engineering** | LLMs, RAG, LangChain, FastAPI, Vector Databases, AI Agents |
 | **Data & Cloud** | MongoDB, MySQL, PostgreSQL, Redis, Cassandra, Oracle, SQL Server, Snowflake, AWS, Azure, GCP |
 | **DevOps & Delivery** | Docker, Kubernetes, Jenkins, Maven, Git/GitHub/GitLab, CI/CD, Agile/Scrum, TDD |
+
 
 <div align="left">
 
