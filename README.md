@@ -91,6 +91,8 @@
 
 <div align="center">
 
-[Portfolio](https://portfolio-eight-tawny-66.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/patel-yash-b6123122a/) · [Email](mailto:patelyash980123@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-eight-tawny-66.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-06B6D4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/patel-yash-b6123122a/)
+[![Email](https://img.shields.io/badge/EMAIL-EC4899?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patelyash980123@gmail.com)
 
 </div>
