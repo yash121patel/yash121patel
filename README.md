@@ -55,14 +55,11 @@
 
 ## Selected portfolio projects
 
-| Project | Technical focus |
-| :--- | :--- |
-| **AI Smart Village Governance Portal** | Grievance triage, multilingual LLM assistance, Next.js, FastAPI, LangChain, RAG |
-| **Enterprise Multi-Agent AI Assistant** | Document Q&A, retrieval, vector search, LangChain, Python, React |
-| **3D Interactive Web Experience & AI Visualizer** | Three.js, WebGL, React and GSAP |
-| **AI-Powered Global Travel & Booking Platform** | Recommendations, booking engine, maps, React, Node.js, MongoDB |
+<div align="center">
 
-**AI agent workflows featured in my portfolio:** Software engineering, voice sales, multi-agent business operations, lead generation, DevOps/SRE, e-commerce, data analytics, recruitment, security operations and website/app building.
+<img src="./projects-neon.svg" alt="Colourful cards featuring four portfolio projects and AI agent workflows" width="100%" />
+
+</div>
 
 <div align="center">
 
