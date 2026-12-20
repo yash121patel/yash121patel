@@ -81,6 +81,14 @@
 
 </div>
 
+## Contribution snake
+
+<div align="center">
+
+<a href="#contribution-snake"><img src="https://raw.githubusercontent.com/yash121patel/yash121patel/output/snake.svg" alt="Animated colourful snake following Yash Patel’s GitHub contribution graph" width="100%" /></a>
+
+</div>
+
 <div align="center">
 
 [Portfolio](https://portfolio-eight-tawny-66.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/patel-yash-b6123122a/) · [Email](mailto:patelyash980123@gmail.com)
