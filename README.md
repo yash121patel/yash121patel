@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-3d.gif" alt="Cinematic 3D holographic AI core for Yash Patel, Full-Stack and AI Engineer" width="100%" />
+<a href="#engineering-intelligent-systems"><img src="./assets/hero-3d.gif" alt="Cinematic 3D holographic AI core for Yash Patel, Full-Stack and AI Engineer" width="100%" /></a>
 
 [![Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-0B90BB?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-eight-tawny-66.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-6656C8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/patel-yash-b6123122a/)
@@ -15,7 +15,7 @@
 
 ## Engineering intelligent systems
 
-<img src="./assets/assets/engineering-intro.svg" alt="Neon engineering profile card: Yash Patel, Software Engineer with 4+ years of experience in distributed applications, full-stack platforms, cloud-native microservices and AI-powered solutions in Gujarat, India." width="100%" />
+<a href="#engineering-intelligent-systems"><img src="./assets/assets/engineering-intro.svg" alt="Neon engineering profile card: Yash Patel, Software Engineer with 4+ years of experience in distributed applications, full-stack platforms, cloud-native microservices and AI-powered solutions in Gujarat, India." width="100%" /></a>
 
 <div align="left">
 
@@ -25,7 +25,7 @@
 
 ## Professional experience
 
-<img src="./experience-neon.svg" alt="Colorful professional experience timeline: Yash Patel's roles at CodePov Technology, Sunline Energy, Deloitte and Future, with verified technologies and outcomes." width="100%" />
+<a href="#professional-experience"><img src="./experience-neon.svg" alt="Colorful professional experience timeline: Yash Patel's roles at CodePov Technology, Sunline Energy, Deloitte and Future, with verified technologies and outcomes." width="100%" /></a>
 
 <div align="left">
 
@@ -43,7 +43,7 @@
 
 <div align="center">
 
-<img src="./profile-details-neon.svg" alt="Colourful cards showing technology skills, selected projects, AI workflows and education" width="100%" />
+<a href="#technology-stack"><img src="./profile-details-neon.svg" alt="Colourful cards showing technology skills, selected projects, AI workflows and education" width="100%" /></a>
 
 </div>
 
@@ -57,7 +57,7 @@
 
 <div align="center">
 
-<img src="./projects-neon.svg" alt="Colourful cards featuring four portfolio projects and AI agent workflows" width="100%" />
+<a href="#selected-portfolio-projects"><img src="./projects-neon.svg" alt="Colourful cards featuring four portfolio projects and AI agent workflows" width="100%" /></a>
 
 </div>
 
@@ -77,7 +77,7 @@
 
 <div align="center">
 
-<img src="./education-neon.svg" alt="Education: MCA at Ganpat University, August 2024 to May 2026; BCA at Sankalchand Patel University, August 2021 to May 2024. Build reliable systems. Lead with purpose. Engineer with intelligence." width="100%" />
+<a href="#education"><img src="./education-neon.svg" alt="Education: MCA at Ganpat University, August 2024 to May 2026; BCA at Sankalchand Patel University, August 2021 to May 2024. Build reliable systems. Lead with purpose. Engineer with intelligence." width="100%" /></a>
 
 </div>
 
