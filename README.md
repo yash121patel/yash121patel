@@ -75,16 +75,13 @@
 
 ## Education
 
-| Degree | University | Duration |
-| :--- | :--- | :--- |
-| Master of Computer Applications (MCA) | Ganpat University, Gujarat | Aug 2024 – May 2026 |
-| Bachelor of Computer Applications (BCA) | Sankalchand Patel University, Gujarat | Aug 2021 – May 2024 |
-
----
-
 <div align="center">
 
-**Build reliable systems. Lead with purpose. Engineer with intelligence.**
+<img src="./education-neon.svg" alt="Education: MCA at Ganpat University, August 2024 to May 2026; BCA at Sankalchand Patel University, August 2021 to May 2024. Build reliable systems. Lead with purpose. Engineer with intelligence." width="100%" />
+
+</div>
+
+<div align="center">
 
 [Portfolio](https://portfolio-eight-tawny-66.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/patel-yash-b6123122a/) · [Email](mailto:patelyash980123@gmail.com)
 
